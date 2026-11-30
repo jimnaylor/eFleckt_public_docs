@@ -1,6 +1,6 @@
 # eFleckt Terms and Conditions
 
-**Effective Date: November 14, 2026**
+**Effective Date: November 30, 2026**
 
 ## 1. Introduction
 
@@ -257,7 +257,7 @@ We may modify these Terms at any time. We will provide at least 30 days' notice 
 
 **19.8 Revocation.** The Owner may revoke a Contact's designation at any time and from any state of the designation or release process, including before acceptance, during an active countdown, and after a release has already completed, regardless of which release path (inactivity, Contact request, or voluntary self-release) produced it and regardless of which delivery method was used. Revocation after a completed release will terminate any ongoing in-app read-only access granted under Section 19.7(b) going forward, but we cannot recall, delete, or otherwise affect copies of an export already downloaded under Section 19.7(a) before revocation, as those copies exist outside our systems.
 
-**19.9 Effect on Account Cleanup and Deletion.** Our standard policies of deactivating and deleting accounts after an extended period of non-payment or inactivity, as described in the Privacy Policy's Data Retention section, do not apply to any account with an accepted Legacy Contact designation. Such accounts are exempt from deactivation and deletion until the applicable release process described in this section, including any pending thirty (30)-day countdown, has fully run its course, regardless of the account's payment or activity status. This exemption does not apply to an account deactivated at the end of a free trial.
+**19.9 Effect on Account Cleanup and Deletion.** Our standard policies of deactivating and deleting accounts after an extended period of non-payment or inactivity, as described in the Privacy Policy's Data Retention section, do not apply to any account with an accepted Legacy Contact designation. Such accounts are exempt from deactivation and deletion until the applicable release process described in this section, including any pending thirty (30)-day countdown, has fully run its course, regardless of the account's payment or activity status. This exemption does not apply to an account whose free trial has ended without a subscription.
 
 **19.10 No Guarantee of Notice or Timing.** Because notifications are sent to the email address on file and delivery cannot be guaranteed, Owners are responsible for keeping their account email address current and for understanding that the timelines in this section run independently of whether notifications are actually received.
 
@@ -294,6 +294,7 @@ We will respond to your inquiry within a reasonable timeframe, typically within 
 
 | Effective Date | Summary |
 |---|---|
+| November 30, 2026 | Wording only (§19.9), to match the Privacy Policy's Data Retention section: an account whose free trial has ended is read-only rather than deactivated, so the last sentence now refers to "an account whose free trial has ended without a subscription". The rule is unchanged. |
 | November 14, 2026 | Legacy Contact: entries the Owner has marked Private, and people or places known only from them, are excluded from the Archive (§19.1); designating a Contact requires an active paid subscription (§19.2); the cleanup exemption does not apply to an account deactivated at the end of a free trial (§19.9). Termination: unused purchased credits are forfeited when a lapsed account is deleted at the end of the retention period, as the Privacy Policy already describes (§14). New Copyright Infringement Notices section (§20); Contact Information is now §21. Trademark symbol added on first mention. Users are asked to accept this version. |
 | September 4, 2026 | Account deletion corrected to the shipped 30-day recovery window with one-click email restore; self-serve data export described (email as fallback); credit pricing detailed (5-minute entries, per-5-minute interviews, monthly refresh, lapsed pay-as-you-go rate); pro-rata refund added for termination on our side other than breach or fraud; counsel-supplied Legacy Contact clause (§19) replaces the future-features placeholder |
 | July 14, 2026 | Third-party provider list replaced with a pointer to Privacy Policy §4.1 (single source of truth; corrects an outdated transcription-vendor reference); aggregated-data and AI-training sections aligned with the Privacy Policy's never-sell / never-train commitments; account-deletion timing corrected to match actual behavior (immediate, no grace period) |
