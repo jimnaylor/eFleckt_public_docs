@@ -1,6 +1,6 @@
 # eFleckt Privacy Policy
 
-**Effective Date: November 14, 2026**
+**Effective Date: November 30, 2026**
 
 ## 1. Introduction
 
@@ -171,7 +171,7 @@ If we become aware of a security breach affecting your personal data, we will no
 - **Deleted accounts:** Deleting your account starts a 30-day recovery window during which one click on the restore link in the confirmation email (or a reply to that email) fully restores it. After the window, your content is removed from active systems and residual copies in encrypted backups are purged within 90 days
 - **Lapsed subscriptions:** If your subscription lapses, your account becomes read-only and your library is retained for 3 years from your last activity. During that period we send periodic reminders and a final warning before anything is removed; recording new entries or resubscribing resets the window. At the end of the period the account follows the deleted-account schedule above (30-day recovery, then purge). Any unused purchased credits are forfeited when the account is deleted at the end of this retention period; once the account and its data are purged, credits cannot be redeemed or refunded.
 - **Legacy-released archives:** An archive that has been released to your designated legacy contact is exempt from the lapsed-subscription schedule
-- **Expired trials:** Trial accounts that never subscribe are deactivated after the trial period, following an emailed warning, with the same 30-day recovery window before permanent removal
+- **Expired trials:** If a free trial ends without a subscription, the account becomes read-only for 30 days, and is then permanently removed as described for deleted accounts above. We email you before the trial ends and again before removal; subscribing at any point keeps the account.
 - **Payment records:** Retained for 7 years as required for tax and financial compliance
 - **AI processing logs:** Transient — not retained after processing is complete
 
@@ -290,6 +290,7 @@ We will respond within 5-7 business days for general questions, and within 45 da
 
 | Effective Date | Summary |
 |---|---|
+| November 30, 2026 | Data retention (§6), in the user's favour; no new data uses: when a free trial ends without a subscription the account is no longer deactivated. It becomes read-only for 30 days and is then permanently removed; emails are sent before the trial ends and again before removal, and subscribing at any point keeps the account. Users are not asked to accept this version again. |
 | November 14, 2026 | Private entries: entries you have marked Private are left out of the About Me life story (§4.1, §12) and never reach a Legacy Contact, along with any people or places known only from them (§7). New optional data: you can record that a person in your journal has passed away, with an optional year; it is listed among what we collect (§2.1) and what Anthropic receives (§4.1). Users are asked to accept this version. |
 | October 24, 2026 | New optional data: pronouns, which you can set in account settings and which are used to write your About Me life story in the third person (§2.1); the life story is now described as third-person and growing with your journal, and the Anthropic row lists your first name and pronouns among what it receives (§2.2, §4.1, §12); pronouns added to the data you can correct (§8). Users are asked to accept this version. |
 | October 22, 2026 | Clarification (descriptive; no new data uses or rights): §8 says where product-update emails can also be switched off: in the app's Settings and at sign-up. |
